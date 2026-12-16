@@ -2,7 +2,7 @@ module github.com/hatena/chi-middlewares
 
 go 1.23
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/go-chi/chi/v5 v5.3.1
