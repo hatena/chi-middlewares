@@ -43,14 +43,14 @@ jobs:
     if: needs.judge-exec.outputs.needs-test-go == 'true'
     permissions:
       contents: read
-    uses: ./.github/workflows/task-test-go.yml
+    uses: $/.github/workflows/task-test-go.yml
 
   lint-markdown:
     needs: judge-exec
     if: needs.judge-exec.outputs.needs-lint-markdown == 'true'
     permissions:
       contents: read
-    uses: ./.github/workflows/task-lint-markdown.yml
+    uses: $/.github/workflows/task-lint-markdown.yml
 
   lint-github-actions:
     needs: judge-exec
@@ -59,4 +59,4 @@ jobs:
       checks: write
       contents: read
       pull-requests: write
-    uses: ./.github/workflows/task-lint-github-actions.yml
+    uses: $/.github/workflows/task-lint-github-actions.yml
